@@ -307,3 +307,4 @@
 | 2026-12-05 07:26:10 | ✅ 출석 성공 | Trigger: schedule |
 | 2026-12-06 07:15:19 | ✅ 출석 성공 | Trigger: schedule |
 | 2026-12-07 07:19:54 | ✅ 출석 성공 | Trigger: schedule |
+| 2026-12-08 13:13:50 | ✅ 출석 성공 | Trigger: schedule |
