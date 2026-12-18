@@ -318,3 +318,4 @@
 | 2026-12-16 16:20:38 | ✅ 출석 성공 | Trigger: schedule |
 | 2026-12-17 07:35:19 | ✅ 출석 성공 | Trigger: schedule |
 | 2026-12-18 04:40:01 | ✅ 출석 성공 | Trigger: schedule |
+| 2026-12-19 04:40:07 | ❌ 실패 | Trigger: schedule |
