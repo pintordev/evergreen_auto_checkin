@@ -1,0 +1,13 @@
+2026-12-31 21:18:27,347 INFO [LOG] write to logs/run_20270101_061827.log
+2026-12-31 21:18:33,819 INFO [GET] https://evergreenjb.me/attendance
+2026-12-31 21:18:36,123 INFO [LOGIN] need login
+2026-12-31 21:18:36,127 INFO [LOGIN] 보안 로그인 페이지 감지 - 직접 입력 시도
+2026-12-31 21:18:38,281 INFO [GET] https://evergreenjb.me/attendance
+2026-12-31 21:18:39,919 INFO ✅ 로그인 프로세스 완료
+2026-12-31 21:18:39,983 INFO ✅ 출석 버튼 클릭 완료
+2026-12-31 21:19:05,211 ERROR ❌ 오류 발생: Message: 
+
+2026-12-31 21:19:05,212 INFO [LOG] append checkin log to CHECKINLOG.md
+2026-12-31 21:19:05,386 INFO [README] Latest Check-in updated.
+2026-12-31 21:19:05,431 ERROR [DEBUG] saved: debug/20270101_061905_fail_DO_ATTENDANCE.png
+2026-12-31 21:19:05,431 ERROR [DEBUG] saved: debug/20270101_061905_fail_DO_ATTENDANCE.html
